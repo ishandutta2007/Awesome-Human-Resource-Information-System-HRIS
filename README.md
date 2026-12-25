@@ -48,43 +48,43 @@ The global HRIS market is valued at approximately **$21B–$23B in 2026** (expan
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Odoo Community HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and HRIS suite uniting employee directories, department hierarchies, recruitment, appraisals, time off, attendance, expenses, and fleet/asset assignments.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source modern HR and payroll suite featuring employee lifecycle management, org charts, recruitment, biometric/geo attendance, shift rosters, leave accruals, expense claims, performance appraisals, and a mobile PWA.
 
-- **[Ever Gauzy (`ever-co/ever-gauzy`)](https://github.com/ever-co/ever-gauzy)** [![GitHub Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy (`ever-co/ever-gauzy`)](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   AGPL-3.0 open-source Enterprise Resource and HRM platform uniting employee management, time/activity tracking, goal/OKR management, invoicing, and payroll.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   MIT-licensed open-source web-based time-tracking and attendance application with multi-user timesheets, team permissions, expense tracking, and invoicing.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   LGPL-2.1 self-hosted Django HRMS and Flutter mobile app covering recruitment/ATS, onboarding, employee directories, attendance, leave management, performance OKRs, IT asset tracking, and payroll.
 
-- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   GPL-3.0 established enterprise HRIS platform providing Personnel Information Management (PIM), leave/time tracking, recruitment, performance appraisals, audit trails, and React Native mobile apps.
 
-- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   MIT-licensed open-source web application for managing employee absences, department rules, custom leave types, bank holidays, and shared iCal team calendars.
 
-- **[OpenCATS (`opencats/OpenCATS`)](https://github.com/opencats/OpenCATS)** [![GitHub Stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers)  
+- **[OpenCATS (`opencats/OpenCATS`)](https://github.com/opencats/OpenCATS)** [![GitHub_Stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers)  
   GPL-2.0 open-source Applicant Tracking System (ATS) managing job requisitions, resume parsing, candidate pipelines, and interview scheduling alongside core HRIS workflows.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Open-source PHP/React HR management platform supporting multi-company employee records, org charts, attendance, leave approvals, expense claims, training, and payroll reports.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   GPL-3.0 PHP/Zend open-source HRMS featuring employee self-service, performance appraisals, background checks, leave management, requisition workflows, and asset tracking.
 
-- **[MintHCM (`minthcm/minthcm`)](https://github.com/minthcm/minthcm)** [![GitHub Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+- **[MintHCM (`minthcm/minthcm`)](https://github.com/minthcm/minthcm)** [![GitHub_Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
   GPL-3.0 open-source Human Capital Management system built on SuiteCRM and Angular covering recruitment, onboarding, competency/skills matrices, time tracking, and HR analytics.
 
-- **[Jorani (`bbalet/jorani`)](https://github.com/bbalet/jorani)** [![GitHub Stars](https://img.shields.io/github/stars/bbalet/jorani?style=social&color=white)](https://github.com/bbalet/jorani/stargazers)  
+- **[Jorani (`bbalet/jorani`)](https://github.com/bbalet/jorani)** [![GitHub_Stars](https://img.shields.io/github/stars/bbalet/jorani?style=social&color=white)](https://github.com/bbalet/jorani/stargazers)  
   AGPL-3.0 open-source PHP leave and overtime management system built for small and medium organizations with multi-level manager approvals, carry-over balances, and REST APIs.
 
-- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub Stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
+- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub_Stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
   Self-hosted React 19, TypeScript, and Supabase HRIS built as an installable desktop/mobile PWA with employee directories, GPS + biometric attendance, and leave management.
 
 ## ⭐ Star History
@@ -97,3 +97,12 @@ The global HRIS market is valued at approximately **$21B–$23B in 2026** (expan
 Thank you for exploring this repository! If you find this curated list helpful, please consider giving it a **⭐ Star**, **🍴 Forking** it, or **📢 Sharing** it with your network.
 
 If you'd like to support ongoing maintenance and curation, you can also [☕ Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Human-Resource-Information-System-HRIS&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Human-Resource-Information-System-HRIS_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Human-Resource-Information-System-HRIS_growth.svg">
+  </picture>
+</a>
